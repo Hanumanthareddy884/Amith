@@ -1,0 +1,80 @@
+body {
+      background-color: #FAF7F2;
+      color: #2C221E;
+      font-family: 'Inter', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    /* Subtle floating hearts animation */
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(0.8) rotate(0deg);
+        opacity: 0;
+      }
+      15% {
+        opacity: 0.45;
+      }
+      85% {
+        opacity: 0.35;
+      }
+      100% {
+        transform: translateY(-100vh) scale(1.15) rotate(18deg);
+        opacity: 0;
+      }
+    }
+
+    .floating-heart {
+      position: absolute;
+      bottom: -40px;
+      pointer-events: none;
+      animation: floatUp linear infinite;
+      color: #E8B4B8;
+      filter: drop-shadow(0 2px 6px rgba(197, 160, 89, 0.25));
+    }
+
+    /* Smooth reveal on scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Gold shimmer border */
+    .gold-gradient-border {
+      background: linear-gradient(135deg, rgba(197, 160, 89, 0.45), rgba(232, 180, 184, 0.35), rgba(197, 160, 89, 0.45));
+    }
+
+    /* Masonry columns */
+    .masonry-grid {
+      column-count: 1;
+      column-gap: 1.25rem;
+    }
+    @media (min-width: 640px) {
+      .masonry-grid {
+        column-count: 2;
+      }
+    }
+    @media (min-width: 1024px) {
+      .masonry-grid {
+        column-count: 3;
+      }
+    }
+    .masonry-item {
+      break-inside: avoid;
+      margin-bottom: 1.25rem;
+    }
+
+    /* Leaflet custom styling */
+    .leaflet-container {
+      font-family: 'Inter', system-ui, sans-serif;
+      z-index: 10;
+    }

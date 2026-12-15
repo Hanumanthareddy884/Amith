@@ -22,13 +22,13 @@ A luxury, romantic digital engagement invitation for **Navya G.M. & Amith T.**, 
 ## Tech Stack
 - **Markup & Styling:** HTML5, Tailwind CSS (CDN), Google Fonts (`Cormorant Garamond` & `Inter`)
 - **Interactivity & Maps:** Vanilla JavaScript, Leaflet (`1.9.4`) with ArcGIS World Street Map tiles, Lucide Icons (`0.460.0`), Canvas Confetti (`1.9.3`)
-- **Assets:** Self-contained single-file HTML with embedded base64 images
+- **Assets:** Separate HTML, CSS, and JavaScript files; images remain embedded
 
 ## Getting Started & Deployment
 1. **Preview Locally:** Open `engagement_celebration.html` directly in any modern web browser.
 2. **Deploy for Free:**
-   - **Netlify Drop:** Drag and drop `engagement_celebration.html` (renamed to `index.html` inside a folder) at `https://app.netlify.com/drop`.
-   - **GitHub Pages / Vercel:** Rename `engagement_celebration.html` to `index.html`, push it to a repository, and enable static hosting.
+   - **Netlify Drop:** Drag and drop the folder containing the HTML, CSS, and JavaScript files at `https://app.netlify.com/drop`.
+   - **GitHub Pages / Vercel:** Rename `engagement_celebration.html` to `index.html`, keep the CSS and JavaScript files beside it, push the folder, and enable static hosting.
 
 > **Note:** RSVP submissions are currently stored client-side in `localStorage`. To collect responses centrally across guests, connect the form submit handler to a backend or form service (such as Formspree, Supabase, or Google Apps Script).
 
